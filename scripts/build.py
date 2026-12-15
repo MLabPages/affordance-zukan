@@ -436,6 +436,10 @@ def head(title: str, description: str, depth: int, extra: list[str]) -> str:
         '<meta property="og:locale" content="ja_JP">',
         f"<title>{esc(title)}</title>",
         f'<link rel="icon" href="{root}favicon.svg" type="image/svg+xml">',
+        f'<link rel="manifest" href="{root}manifest.webmanifest">',
+        f'<link rel="apple-touch-icon" href="{root}home-192.png">',
+        f'<link rel="stylesheet" href="{root}home-add.css">',
+        f'<script defer src="{root}home-add.js"></script>',
         f'<link rel="stylesheet" href="{root}styles.css">',
     ]
     lines.extend(extra)
@@ -693,6 +697,7 @@ def render_entry(entry: dict, previous: dict | None, nxt: dict | None) -> str:
         "\n".join(plates),
         "  </div>",
         "\n".join(sections),
+        '  <div id="home-add" hidden></div>',
         '  <nav class="pager" aria-label="前後の回">',
         pager_link("prev", "前の回", previous, "これが最初の回です"),
         pager_link("next", "次の回", nxt, "まだ次の回はありません"),

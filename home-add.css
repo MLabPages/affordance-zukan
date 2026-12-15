@@ -1,0 +1,27 @@
+#home-add:not([hidden]) {
+  margin: 2rem auto;
+  padding: 1.25rem 1rem;
+  text-align: center;
+  color: #7d2a26;
+  background: #f3efe4;
+  border: 1px solid #7d2a2633;
+  border-radius: 12px;
+  font-size: .95rem;
+  line-height: 1.75;
+}
+#home-add button {
+  display: block;
+  margin: .75rem auto 0;
+  padding: .65rem 1.25rem;
+  min-height: 44px;
+  border: none;
+  border-radius: 24px;
+  font: inherit;
+  font-weight: bold;
+  background: #7d2a26;
+  color: white;
+  cursor: pointer;
+}
+#home-add button:focus-visible { outline: 2px solid currentColor; outline-offset: -5px; }
+#home-add aside { margin: .8rem auto 0; max-width: 28em; font-size: .9rem; }
+@media print { #home-add:not([hidden]) { display: none; } }
