@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<!-- scripts/build.py が data/entries.json から生成。手で編集しない。 -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3efe4">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<meta name="generator" content="scripts/build.py">
+<meta name="description" content="第38回（2026年12月25日（金））。画面を下に引っ張って更新（隠れた操作を「動かしながら教える」仕組み）。分野はWeb・アプリのUI（ジェスチャー操作）。">
+<meta property="og:title" content="画面を下に引っ張って更新（隠れた操作を「動かしながら教える」仕組み）｜第38回｜アフォーダンス図鑑">
+<meta property="og:description" content="第38回（2026年12月25日（金））。画面を下に引っ張って更新（隠れた操作を「動かしながら教える」仕組み）。分野はWeb・アプリのUI（ジェスチャー操作）。">
+<meta property="og:locale" content="ja_JP">
+<title>画面を下に引っ張って更新（隠れた操作を「動かしながら教える」仕組み）｜第38回｜アフォーダンス図鑑</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../home-192.png">
+<link rel="stylesheet" href="../home-add.css">
+<script defer src="../home-add.js"></script>
+<link rel="stylesheet" href="../styles.css">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-25">
+<link rel="prev" href="037.html">
+</head>
+<body class="page-entry">
+<a class="skip" href="#main">本文へスキップ</a>
+<header class="masthead">
+  <div class="wrap">
+    <p class="brand"><a href="../index.html">アフォーダンス図鑑</a></p>
+    <p class="tagline">毎日ひとつのアフォーダンスの好例</p>
+    <div class="masthead-rule" aria-hidden="true"></div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<article class="entry">
+  <p class="back"><a href="../index.html">一覧へ戻る</a></p>
+  <header class="entry-header">
+    <p class="entry-kicker">
+      <span class="entry-no">第38回</span>
+      <time datetime="2026-12-25">2026年12月25日（金）</time>
+      <span class="entry-category">Web・アプリのUI（ジェスチャー操作）</span>
+    </p>
+    <h1 class="entry-title">画面を下に引っ張って更新（隠れた操作を「動かしながら教える」仕組み）</h1>
+  </header>
+  <div class="plates">
+    <figure class="plate">
+      <img src="../images/038-1.png" alt="左から右へ3段階のスマートフォン画面を並べた図。題は「画面を下に引くと『動きながら教えてくれる』3段階」。①「引き始める（青枠）」ではリスト上端に下向き矢印と「下に引いて更新」が現れ、指を戻せばキャンセルできることを示す。②「しきい値を超える（緑枠）」では確定ラインを越えて矢印が上向きに反転し「離すと更新」へ変化する。③「指を離す（青緑枠）」では回転する読み込みアイコンと「読み込み中…」が表示される。最下部に「ポイント：静止画面に手がかりがなくても、『新着を見るためのスクロール』の延長に置き、操作中の変化で使い方を教える」とまとめている。" width="1200" height="860" loading="eager" fetchpriority="high">
+      <figcaption>
+        <span class="fig-no">図1</span> プル・トゥ・リフレッシュは、静止画面では隠れている操作を、引き始め・確定ライン・読み込みの3段階の変化で動きながら伝えます（Tweetie 2・2009年〜をもとに作成）。
+      </figcaption>
+    </figure>
+    <figure class="plate">
+      <img src="../images/038-2.png" alt="左右の比較図。題は「ジェスチャー操作の落とし穴：見える手がかり vs 隠れた操作」。左の緑枠「① 気づけて迷わない設計」では、画面右上に緑の「更新」ボタンを置きつつ「下に引いても更新できます」の案内を併設し、「見つけやすさ○・操作の速さ○・誤操作防止○」を示す。右の赤枠「② 隠れたアフォーダンスの罠」ではボタンがなく、「伸びるのに何も起きない…」という余白や「？どこを触れば更新？」「？長押し？振る？」の疑問を重ね、「見つけやすさ×・確定点の明快さ×・誤操作防止×」と対比している。最下部に「まとめ：ジェスチャーは熟練者の近道。見えるシグニファイアや操作中の案内と組ませて初めて親切になる」とまとめている。" width="1200" height="860" loading="lazy" decoding="async">
+      <figcaption>
+        <span class="fig-no">図2</span> ジェスチャーだけに頼ると発見性が失われ、偽の手がかりや誤操作を招きます。見えるシグニファイアとの併用が有効です（Norman &amp; Nielsen 2010 をもとに作成）。
+      </figcaption>
+    </figure>
+  </div>
+  <section class="entry-section">
+    <h2>何がどう行為を誘っているか</h2>
+    <p>スマートフォンのタイムラインやメール一覧の一番上で、さらに画面を下にぐっと引っ張ると最新情報が読み込まれる「プル・トゥ・リフレッシュ（Pull-to-Refresh）」。2009年10月にローレン・ブリヒターがiPhone用Twitterアプリ「Tweetie 2」で生み出し、のちにAppleのiOS 6（UIRefreshControl）やGoogleのガイドラインにも取り入れられた定番の操作です。</p>
+    <p>面白いのは、静止した画面には「下に引ける」ボタンも矢印も見当たらないのに、多くの人が迷わず使いこなせている点です。ここには2つの工夫があります。1つ目は、人が「新しい投稿を見よう」とリストの上端へスクロールする自然な身体動作の延長線上に操作を置いたこと。ブリヒター自身も「新しいものを見たいときは上へスクロールする。だからスクロールそのものをジェスチャーにした」と語っています。</p>
+    <p>2つ目は、操作の途中で画面がリアルタイムに使い方を教えてくれる「動的なシグニファイア」と「即時のフィードバック」です。上端から下に引き始めると、隠れていた余白から下向き矢印と「下に引いて更新」という案内が現れます。そのまま一定の確定ライン（しきい値）まで引くと、矢印がくるっと上向きに反転して「離すと更新」へ切り替わります。確定ラインの手前で指を戻せばキャンセルでき、超えてから離せば回転表示が出て読み込みが始まります（図1）。説明ダイアログを出さず、UIの動きそのものが手順書になっているのです。</p>
+  </section>
+  <section class="entry-section">
+    <h2>惜しい例・悪い例との対比</h2>
+    <p>一方で、ドン・ノーマンとヤコブ・ニールセン（2010）が『Interactions』誌の論文「Gestural Interfaces: A Step Backward in Usability」で警鐘を鳴らしたとおり、ジェスチャー操作には大きな弱点があります。画面に目に見える手がかり（シグニファイア）がないため、初めて使う人が機能の存在に気づけない「隠れたアフォーダンス（hidden affordance）」になりやすく、意図しない誤操作も起きやすいのです。</p>
+    <p>プル・トゥ・リフレッシュがうまく機能するのは、スクロールという日常動作の延長にあり、動かし始めた瞬間に矢印や文言で確定点を教えてくれるからです。逆に、スクロールと無関係な「3本指スワイプ」「長押し」「端末を振る」などに重要機能を割り当ててボタンを消してしまうと、知らない人は一生たどり着けません（図2の右）。</p>
+    <p>また、プル・トゥ・リフレッシュが広く学習された規約（convention）になった現在ならではの落とし穴もあります。更新に対応していない画面でも端まで行くと伸びて跳ね返る（ラバーバンド）動きだけが起きると、「引っ張れば更新できそう」という偽のアフォーダンスのように感じられます。さらに、文字や矢印の反転を省いてロゴ演出だけにすると「どこまで引けば離してよいか」が曖昧になり、少し画面を戻したいだけのつもりが誤更新を招くこともあります。</p>
+  </section>
+  <section class="entry-section">
+    <h2>使いどころのひとこと</h2>
+    <p>学生のアプリ制作や自分の研究サイト・プロトタイプで、「画面をすっきりさせたいからボタンを消してジェスチャーにしよう」と考えたときこそ要注意です。ジェスチャーは「最初は目に見えない＝気づかれない」のが大前提です。もし取り入れるなら、①ユーザーがすでに自然に行う動きの延長に置く、②動かし始めた瞬間に矢印や文言の変化で確定点を伝える、③途中で指を戻せばキャンセルできる、④必要なら明示的なボタン（見えるシグニファイア）を併設する、の4点を点検してみてください。ジェスチャーを「熟練者の近道」として位置づける考え方は、授業やスライドでのUI解説にもそのまま使えます。</p>
+  </section>
+  <section class="entry-section sources">
+    <h2>出典</h2>
+    <ol>
+      <li><a href="https://jnd.org/gestural-interfaces-a-step-backwards-in-usability/">Norman, D. A., &amp; Nielsen, J. (2010). Gestural Interfaces: A Step Backward in Usability. Interactions, 17(5), 46–49.（ジェスチャーUIにおけるシグニファイアの不在、発見性の低下、誤操作の課題）</a></li>
+      <li><a href="https://jnd.org/books/the-design-of-everyday-things-revised-and-expanded-edition/">Norman, D. A. (2013). The Design of Everyday Things (Revised and expanded ed.). Basic Books.（知覚されたアフォーダンス、シグニファイア、フィードバックと発見性）</a></li>
+      <li><a href="https://interfacelineage.com/pull-to-refresh-gesture">Interface Lineage. Pull-to-Refresh Gesture（Tweetie 2（2009年10月9日・Loren Brichter）での考案経緯、段階的な文言と矢印反転、iOS 6のUIRefreshControlやGoogleガイドラインへの展開）</a></li>
+      <li><a href="https://developer.apple.com/documentation/swiftui/refreshaction">Apple Developer Documentation. RefreshAction（SwiftUIにおける標準のプル・トゥ・リフレッシュ機構）</a></li>
+    </ol>
+  </section>
+  <div id="home-add" hidden></div>
+  <nav class="pager" aria-label="前後の回">
+  <a class="prev" href="037.html" rel="prev">
+    <span class="pager-dir">前の回</span>
+    <span class="pager-title">第37回　ポットの持ち手と注ぎ口の向き（握れるのに注げない『マゾヒストのポット』）</span>
+  </a>
+  <span class="next is-disabled">
+    <span class="pager-dir">次の回</span>
+    <span class="pager-title">まだ次の回はありません</span>
+  </span>
+  </nav>
+</article>
+</div>
+</main>
+<footer class="colophon">
+<div class="wrap">
+    <p>文章は出典をもとにAIが学習用に要約したものです。詳しくは各回の出典へ。</p>
+    <p>図はAIが書いたコードで描いています。</p>
+</div>
+</footer>
+</body>
+</html>
